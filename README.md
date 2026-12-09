@@ -81,6 +81,10 @@ The **Field Journal** tracks `0/23` entries discovered throughout your upriver r
 ### Windows
 Double-click `Start website (Windows).bat` (or run `start-website.ps1` via PowerShell). Your default browser will open at `http://localhost:8080/` (or the next available port).
 
+### macOS & Linux
+- **macOS:** Double-click `Start website (Mac).command` (if Gatekeeper prompts on first run, right-click → **Open**).
+- **Linux:** Run `bash "Start website (Mac).command"` in the project directory.
+
 ### Node.js / VS Code Live Server
 If you have Node.js or VS Code installed, you can also serve the project with:
 
