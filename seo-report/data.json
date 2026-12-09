@@ -1,0 +1,26 @@
+{
+  "score": 96,
+  "issues": [
+    {
+      "type": "warning",
+      "message": "Meta description too long (183 chars). May be truncated."
+    },
+    {
+      "type": "info",
+      "message": "No canonical URL specified"
+    }
+  ],
+  "passed": [
+    "Title tag is properly configured",
+    "Single H1 heading present",
+    "Open Graph meta tags present",
+    "Viewport meta tag present",
+    "Language attribute set"
+  ],
+  "meta": {
+    "title": "Chameleon Capstan - Jungle Pigment Winch Challenge",
+    "description": "A tactical fantasy jungle hauling game using pigment-shift capstan winches to guide a heavy cargo barge past treacherous currents, sound-sensitive sentries, and camouflaged predators.",
+    "canonical": null,
+    "ogImage": null
+  }
+}
