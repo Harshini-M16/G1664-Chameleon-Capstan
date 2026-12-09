@@ -101,3 +101,19 @@ This project is a static web bundle and can be deployed to any static hosting pr
 ### GitHub Pages & Vercel
 - **GitHub Pages:** In your repository settings, go to **Pages → Deploy from a branch**, select `main` and `/ (root)`.
 - **Vercel:** Run `vercel deploy` from the project root or import the repository in the Vercel dashboard.
+
+## Project Structure
+
+```text
+.
+├── index.html                   # Main game entry point and UI shell
+├── nce-runtime.js               # Export runtime helper script
+├── start-website.ps1            # PowerShell local HTTP server
+├── Start website (Windows).bat  # Windows one-click launcher
+├── Start website (Mac).command  # macOS/Linux one-click launcher
+├── seo-report/
+│   ├── data.json                # Automated SEO audit metrics
+│   ├── index.html               # Visual SEO report viewer
+│   └── README.md                # SEO report notes
+└── README.md                    # Project documentation
+```
