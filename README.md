@@ -73,3 +73,10 @@ The expedition spans **25 sectors** organized into **4 phases**:
 ## Field Journal
 
 The **Field Journal** tracks `0/23` entries discovered throughout your upriver rescue expedition, recording hazards, river ecology, and tactical notes as you progress through the sectors.
+
+## Running Locally
+
+> **Important:** Do not open `index.html` directly via `file://` — modern browsers block ES modules and external assets when loaded straight from a folder. Always serve the directory over HTTP.
+
+### Windows
+Double-click `Start website (Windows).bat` (or run `start-website.ps1` via PowerShell). Your default browser will open at `http://localhost:8080/` (or the next available port).
