@@ -35,3 +35,17 @@ Switch between three pigment-infused winch modes on the fly to adapt to river ha
 | **Green** | `[1]` | 2 / 3 | 2 / 3 | **Low Heat** — balanced hauling without rapid overheating |
 | **Blue** | `[2]` | 1 / 3 | 3 / 3 | **Wave Hold** — ultra-quiet steady hold against currents |
 | **Orange** | `[3]` | 3 / 3 | 1 / 3 | **Gets Hot** — maximum pull power, high noise & heat buildup |
+
+## Controls Reference
+
+### Desktop
+- **Move:** `W`, `A`, `S`, `D`
+- **Dock / Undock Winch:** `E`
+- **Haul Cargo:** Hold `Space`
+- **Switch Winch Mode:** `1` (Green), `2` (Blue), `3` (Orange)
+- **Start Sector:** `Enter`
+
+### Touch / Mobile
+- **Move:** On-screen directional pad (`▲`, `▼`, `◀`, `▶`) or tap navigation
+- **Dock / Haul:** Dedicated **Tap Dock** and **Hold Haul** buttons
+- **Switch Winch Mode:** Tap the Green, Blue, or Orange mode cards directly
