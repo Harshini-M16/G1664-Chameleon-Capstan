@@ -80,3 +80,12 @@ The **Field Journal** tracks `0/23` entries discovered throughout your upriver r
 
 ### Windows
 Double-click `Start website (Windows).bat` (or run `start-website.ps1` via PowerShell). Your default browser will open at `http://localhost:8080/` (or the next available port).
+
+### Node.js / VS Code Live Server
+If you have Node.js or VS Code installed, you can also serve the project with:
+
+```bash
+npx serve .
+```
+
+Or right-click `index.html` in VS Code and choose **Open with Live Server**.
