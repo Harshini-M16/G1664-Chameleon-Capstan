@@ -125,3 +125,8 @@ The included `seo-report/` directory captures an automated audit of the site met
 - **Overall Score:** `96 / 100`
 - **Passed Checks:** Title tag, single `<h1>` heading, Open Graph tags, viewport meta tag, and language attribute (`en`).
 - **Notes:** Meta description is 183 characters (may be truncated in search snippets) and no canonical URL is specified.
+
+## Asset & Network Notes
+
+- Exported on **2026-12-09** from `2d-game-theta.vercel.app` using **NoCodeExport** in hotlink mode.
+- The compiled game bundle (`index-DfbrUsxu.js`), stylesheet (`index-Dbmuhcn5.css`), and Google Fonts (`Fraunces`, `IBM Plex Mono`, `Lora`) are loaded remotely, so an active internet connection is required to play.
