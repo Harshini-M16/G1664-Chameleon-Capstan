@@ -130,3 +130,8 @@ The included `seo-report/` directory captures an automated audit of the site met
 
 - Exported on **2026-12-09** from `2d-game-theta.vercel.app` using **NoCodeExport** in hotlink mode.
 - The compiled game bundle (`index-DfbrUsxu.js`), stylesheet (`index-Dbmuhcn5.css`), and Google Fonts (`Fraunces`, `IBM Plex Mono`, `Lora`) are loaded remotely, so an active internet connection is required to play.
+
+## Browser Compatibility & Display
+
+- Uses a responsive `1280×720` HTML5 `<canvas>` scaled to `100dvh` with touch-action controls and short-landscape layout support.
+- Works in modern Chromium, Firefox, and Safari browsers on both desktop and mobile viewports.
