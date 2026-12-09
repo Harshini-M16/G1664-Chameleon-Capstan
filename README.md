@@ -140,3 +140,11 @@ The included `seo-report/` directory captures an automated audit of the site met
 
 - **Blank screen or missing scripts when opening `index.html`:** Make sure you are accessing the site through `http://localhost:8080/` via one of the launcher scripts rather than `file://`.
 - **Port 8080 already in use:** The built-in `start-website.ps1` and `Start website (Mac).command` launchers automatically fall back to the next free port.
+
+## Repository Info
+
+- **Repository:** [Harshini-M16/G1664-Chameleon-Capstan](https://github.com/Harshini-M16/G1664-Chameleon-Capstan)
+- **Category:** 2D Tactical Jungle Hauling Game
+
+---
+*Documentation maintained in [README.md](./README.md).*
