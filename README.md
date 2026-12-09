@@ -19,3 +19,9 @@
 ## Overview
 
 Help the chameleon engineer pull a stranded supply boat upriver past rushing currents, sharp-eared hounds, and hidden predators. Chameleon Capstan combines tactical stealth, resource heat management, and river-current navigation across 25 handcrafted sectors.
+
+## Core Gameplay Loop
+
+1. **Move** — Navigate the chameleon engineer along the riverbank and wooden walkways using `WASD` (desktop) or directional tap controls (mobile/touch).
+2. **Dock** — Attach to a river capstan winch when positioned nearby (`[E]` key or **Tap Dock**).
+3. **Haul** — Hold `[Space]` (or **Hold Haul**) to crank the capstan and tow the supply barge upriver while managing noise, river currents, and winch heat.
