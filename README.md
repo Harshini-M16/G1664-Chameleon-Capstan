@@ -89,3 +89,11 @@ npx serve .
 ```
 
 Or right-click `index.html` in VS Code and choose **Open with Live Server**.
+
+## Deployment
+
+This project is a static web bundle and can be deployed to any static hosting provider:
+
+- **Netlify:** Drag and drop the project folder to [app.netlify.com/drop](https://app.netlify.com/drop)
+- **Cloudflare Pages:** Connect this GitHub repository and deploy the root directory
+- **Custom Server:** Upload the files via SCP/SFTP and point your web root to this directory
