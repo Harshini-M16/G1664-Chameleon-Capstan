@@ -58,3 +58,14 @@ The expedition spans **25 sectors** organized into **4 phases**:
 - **Phase 2:** Sectors 9–13
 - **Phase 3:** Sectors 14–20
 - **Phase 4:** Sectors 21–25
+
+### Phase 1 Sectors (1–8)
+
+1. **Sector 1:** Jungle Training *(Upper Nursery Bank)* — Diff 1/5
+2. **Sector 2:** Predator Territory *(Briar Crossing)*
+3. **Sector 3:** The Reedmaze Bend *(Lower Fen)*
+4. **Sector 4:** The Reedglass Oxbow *(Reedglass Marsh)*
+5. **Sector 5:** The Siltglass Cut *(Pale Silt Oxbow)*
+6. **Sector 6:** The Sedgeglass Reach *(Reed-Island Channel)*
+7. **Sector 7:** The Reedglass Reach *(Braided Marsh)*
+8. **Sector 8:** The Limestone Loop *(Limestone Shelf)*
