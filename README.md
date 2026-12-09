@@ -25,3 +25,13 @@ Help the chameleon engineer pull a stranded supply boat upriver past rushing cur
 1. **Move** — Navigate the chameleon engineer along the riverbank and wooden walkways using `WASD` (desktop) or directional tap controls (mobile/touch).
 2. **Dock** — Attach to a river capstan winch when positioned nearby (`[E]` key or **Tap Dock**).
 3. **Haul** — Hold `[Space]` (or **Hold Haul**) to crank the capstan and tow the supply barge upriver while managing noise, river currents, and winch heat.
+
+## Pigment-Shift Winch Modes
+
+Switch between three pigment-infused winch modes on the fly to adapt to river hazards:
+
+| Mode | Shortcut | Pull Speed | Quietness | Special Trait |
+| :--- | :---: | :---: | :---: | :--- |
+| **Green** | `[1]` | 2 / 3 | 2 / 3 | **Low Heat** — balanced hauling without rapid overheating |
+| **Blue** | `[2]` | 1 / 3 | 3 / 3 | **Wave Hold** — ultra-quiet steady hold against currents |
+| **Orange** | `[3]` | 3 / 3 | 1 / 3 | **Gets Hot** — maximum pull power, high noise & heat buildup |
