@@ -117,3 +117,11 @@ This project is a static web bundle and can be deployed to any static hosting pr
 │   └── README.md                # SEO report notes
 └── README.md                    # Project documentation
 ```
+
+## SEO Audit Summary
+
+The included `seo-report/` directory captures an automated audit of the site metadata:
+
+- **Overall Score:** `96 / 100`
+- **Passed Checks:** Title tag, single `<h1>` heading, Open Graph tags, viewport meta tag, and language attribute (`en`).
+- **Notes:** Meta description is 183 characters (may be truncated in search snippets) and no canonical URL is specified.
