@@ -135,3 +135,8 @@ The included `seo-report/` directory captures an automated audit of the site met
 
 - Uses a responsive `1280×720` HTML5 `<canvas>` scaled to `100dvh` with touch-action controls and short-landscape layout support.
 - Works in modern Chromium, Firefox, and Safari browsers on both desktop and mobile viewports.
+
+## Troubleshooting
+
+- **Blank screen or missing scripts when opening `index.html`:** Make sure you are accessing the site through `http://localhost:8080/` via one of the launcher scripts rather than `file://`.
+- **Port 8080 already in use:** The built-in `start-website.ps1` and `Start website (Mac).command` launchers automatically fall back to the next free port.
