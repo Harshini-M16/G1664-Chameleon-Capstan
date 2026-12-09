@@ -15,3 +15,7 @@
 - [Project Structure](#project-structure)
 - [SEO Audit Summary](#seo-audit-summary)
 - [Troubleshooting](#troubleshooting)
+
+## Overview
+
+Help the chameleon engineer pull a stranded supply boat upriver past rushing currents, sharp-eared hounds, and hidden predators. Chameleon Capstan combines tactical stealth, resource heat management, and river-current navigation across 25 handcrafted sectors.
