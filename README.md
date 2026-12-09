@@ -69,3 +69,7 @@ The expedition spans **25 sectors** organized into **4 phases**:
 6. **Sector 6:** The Sedgeglass Reach *(Reed-Island Channel)*
 7. **Sector 7:** The Reedglass Reach *(Braided Marsh)*
 8. **Sector 8:** The Limestone Loop *(Limestone Shelf)*
+
+## Field Journal
+
+The **Field Journal** tracks `0/23` entries discovered throughout your upriver rescue expedition, recording hazards, river ecology, and tactical notes as you progress through the sectors.
