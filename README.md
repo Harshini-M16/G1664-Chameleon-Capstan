@@ -49,3 +49,12 @@ Switch between three pigment-infused winch modes on the fly to adapt to river ha
 - **Move:** On-screen directional pad (`▲`, `▼`, `◀`, `▶`) or tap navigation
 - **Dock / Haul:** Dedicated **Tap Dock** and **Hold Haul** buttons
 - **Switch Winch Mode:** Tap the Green, Blue, or Orange mode cards directly
+
+## Campaign Structure (4 Phases · 25 Sectors)
+
+The expedition spans **25 sectors** organized into **4 phases**:
+
+- **Phase 1:** Sectors 1–8
+- **Phase 2:** Sectors 9–13
+- **Phase 3:** Sectors 14–20
+- **Phase 4:** Sectors 21–25
